@@ -1,25 +1,7 @@
-%% ================================================================
-%  Q1 SISO DESIGN (Hard SISO from proposal): u = Q1  -->  y = T2
-%  Two-zone thermal RC model (states [T1;T2]), with disturbances Tout,qint,Q2dist
-%
-%  Controller (not just PID): start with Kp, then Lead + PI + Roll-off (loop shaping)
-%  Outputs:
-%   1) Closed-loop stability (poles, margins, Nyquist)
-%   2) Time-domain performance (rise/settling/overshoot + band-entry checks)
-%   3) Frequency-domain perf (loop gain, S/T/KS, noise vs disturbance, FFT)
-%   4) Robustness (uncertainty + Monte Carlo; robuststab/ucover if available)
-%
-%  Save as: part1.m   and run
-%  ================================================================
-clear; close all; clc;
 
-%% -------------------------
-% 0) Time units
-% -------------------------
 min2sec = 60;
 hr2sec  = 3600;
 
-%% -------------------------
 % 1) Nominal model (two-zone RC)
 % -------------------------
 % Nominal parameters
